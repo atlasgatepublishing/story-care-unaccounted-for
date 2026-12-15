@@ -1,0 +1,8 @@
+Original file: 2026-11-25 CLA Audit Engagements & Jail Commissary-Welfare Info.zip
+Size: 49949478
+SHA256 whole: 96f3a89b73ccbd41deb3b7aaf98a586fee6de7e638dfe91973a7e36fda0bb1ff
+Parts (concatenate in order to restore):
+cla-audit-engagements-2026-11-25.zip.part01 15000000 bytes sha256 d4eb76876991b7c310a85422425ff5b5a1b5e79a0ddaa6390927c5b152eea593
+cla-audit-engagements-2026-11-25.zip.part02 15000000 bytes sha256 266ec37dc192015bc8f6ddf3b9fc9d769e9a9b7fff3127f16a0c99d2610e4a38
+cla-audit-engagements-2026-11-25.zip.part03 15000000 bytes sha256 c032bc65242c1ab62e5a7d89130b530a585044864af1d8c4dae1e157c578ac55
+cla-audit-engagements-2026-11-25.zip.part04 4949478 bytes sha256 d4eb9abfce329b3b2f4513262aeb243cd2cc3282da31dd94efb27df667b8b1a7
